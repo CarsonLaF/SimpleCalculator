@@ -39,6 +39,9 @@ public partial class Form1 : Form
 
         AddButton("+", 20, (a, b) => a + b);
         AddButton("-", 90, (a, b) => a - b);
+        AddButton("×", 160, (a, b) => a * b);
+        AddButton("÷", 230, (a, b) =>
+            b == 0 ? throw new DivideByZeroException() : a / b);
     }
 
     private void AddButton(
